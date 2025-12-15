@@ -1,0 +1,9 @@
+||adobe.com^
+||adobe.io^
+||adobe.net^
+||adobestats.io^
+||adobelogin.com^
+||adobedc.net^
+||adobedtm.com^
+||adobeccstatic.com^
+||adobegenuine.com^
